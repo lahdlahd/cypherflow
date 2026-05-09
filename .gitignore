@@ -1,0 +1,9 @@
+node_modules
+.env
+.next
+dist
+out
+coverage
+.vercel
+npm-debug.log*
+yarn-error.log*

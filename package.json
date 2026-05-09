@@ -1,0 +1,17 @@
+{
+  "name": "cypherflow",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w apps/web",
+    "build": "npm run build -w apps/web",
+    "lint": "npm run lint -w apps/web",
+    "contracts:compile": "npm run compile -w packages/contracts",
+    "contracts:test": "npm run test -w packages/contracts",
+    "contracts:deploy": "npm run deploy -w packages/contracts",
+    "abi:build": "npm run abi:build -w packages/contracts"
+  }
+}
